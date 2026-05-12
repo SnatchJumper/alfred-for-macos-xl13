@@ -1,4 +1,4 @@
-#  
+#  Get the ultimate Alfred for macOS addon with Alfred for macOS rare Addon - dark mode and export to PDF. Featuring dark mode and export to PDF, it's the best choice for macOS users.
 
 
 
